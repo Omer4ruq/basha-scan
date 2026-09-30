@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BashaScan — Describe it once</title>
+<meta name="description" content="AI property search for Bangladesh, Dhaka first. Describe the flat you want once, in your own words. BashaScan keeps checking every Dhaka listing and tells you when one fits.">
+<meta name="theme-color" content="#0d1216">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=Hind+Siliguri:wght@500;600&display=swap" rel="stylesheet">
+<link rel="modulepreload" href="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.170.0/three.module.min.js" crossorigin>
+<script>(function(){var t;try{t=localStorage.getItem("bs-theme")}catch(e){}if(t!=="light"&&t!=="dark"){t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"}document.documentElement.setAttribute("data-theme",t);})();</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#founding">Skip to sign-up</a>
+
+<!-- Miniature Dhaka: one fixed WebGL canvas behind the whole page -->
+<div class="stage" aria-hidden="true">
+  <canvas id="city"></canvas>
+  <div class="stage__poster"></div>
+  <div class="stage__grain"></div>
+</div>
+<div class="tags" id="tags" aria-hidden="true"></div>
+<svg class="leader" id="leader" aria-hidden="true"><line x1="0" y1="0" x2="0" y2="0"/><circle r="4"/></svg>
+
+<!-- Scan card for clicked buildings -->
+<div class="peek" id="peek" role="status" aria-live="polite" hidden>
+  <button class="peek__x" type="button" aria-label="Close">×</button>
+  <p class="peek__score"><span id="peekScore">0</span><small>%</small></p>
+  <div>
+    <p class="peek__title" id="peekTitle">Scanned</p>
+    <p class="peek__why" id="peekWhy"></p>
+    <p class="peek__unsure" id="peekUnsure"></p>
+  </div>
+</div>
+
+<header class="nav" id="nav">
+  <a class="nav__logo" href="#top" aria-label="BashaScan home">
+    <span class="logo__mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 27V14L16 5l11 9v13h-8v-7h-6v7Z"/><circle cx="22.5" cy="11" r="3.2"/></svg></span>
+    <span class="logo__word">Basha<b>Scan</b></span>
+    <span class="logo__bn" lang="bn">বাসা</span>
+  </a>
+  <nav class="nav__links" aria-label="Main">
+    <a href="#brief">How it finds</a>
+    <a href="#matches">Matches</a>
+    <a href="#fit">How it ranks</a>
+    <a href="#faq">Questions</a>
+  </nav>
+  <button class="switch" id="themeBtn" type="button" role="switch" aria-checked="false" aria-label="Daytime Dhaka">
+    <span class="switch__track" aria-hidden="true">
+      <span class="switch__knob">
+        <svg class="i-moon" viewBox="0 0 24 24"><path d="M20.3 14.6A8.5 8.5 0 0 1 9.4 3.7a8.5 8.5 0 1 0 10.9 10.9Z"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3 7 7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7"/></svg>
+      </span>
+    </span>
+  </button>
+  <a class="btn btn--amber btn--sm" href="#founding">Join the first 100</a>
+</header>
+
+<main id="top">
+
+  <!-- 1. HERO -->
+  <section class="hero" id="hero" aria-labelledby="hero-title">
+    <div class="hero__inner">
+      <p class="hero__place"><span class="dot"></span><span><span class="when-dark">Dhaka, after maghrib.</span><span class="when-light">Dhaka, this morning.</span> Founding access is open.</span></p>
+      <h1 class="hero__title" id="hero-title">
+        <span class="line"><span>Describe it once.</span></span>
+        <span class="line"><span>We'll keep <em>looking.</em></span></span>
+      </h1>
+      <p class="hero__lede">Tell us the flat you want, in your own words. BashaScan checks every Dhaka listing, every day, and lets you know the moment one fits.</p>
+      <div class="hero__cta">
+        <a class="btn btn--amber" href="#founding">Claim a free founding place</a>
+        <p class="meter"><span class="meter__bar"><i style="--p:.37"></i></span><span><b class="js-claimed">37</b> of 100 places claimed</span></p>
+      </div>
+    </div>
+    <p class="hero__hint"><span class="hint__mouse"></span>Tap any building to scan it. Scroll, and watch Dhaka narrow down.</p>
+  </section>
+
+  <!-- 2. BRIEF: the city filters itself clause by clause -->
+  <section class="brief" id="brief" aria-labelledby="brief-title">
+    <div class="brief__pin">
+      <div class="brief__card">
+        <h2 class="eyebrow" id="brief-title">One sentence. All of Dhaka, filtered.</h2>
+        <p class="brief__sentence" id="sentence" aria-label="I want 3 bedrooms, a lift and generator backup, under 1.5 crore taka, within 30 minutes of Motijheel by Metro, close to a good school.">
+          <span class="q">“I want</span>
+          <span class="clause" data-i="0">3 bedrooms,</span>
+          <span class="clause" data-i="1">a lift and generator backup,</span>
+          <span class="clause" data-i="2">under <span class="tk">৳</span>1.5 crore,</span>
+          <span class="clause" data-i="3">30 min to Motijheel by Metro,</span>
+          <span class="clause" data-i="4">close to a good school.”</span>
+        </p>
+        <div class="brief__count">
+          <span class="count__n" id="count">0</span>
+          <span class="count__l">buildings in this model<br>still in the running</span>
+        </div>
+        <ol class="brief__steps" aria-hidden="true"><li></li><li></li><li></li><li></li><li></li></ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. MATCHES -->
+  <section class="matches" id="matches" aria-labelledby="matches-title">
+    <div class="matches__pin">
+      <div class="matches__head">
+        <h2 class="h2" id="matches-title">Three flats left. <em>Each one tells you why.</em></h2>
+        <p class="sub">Every match arrives with a score, the reasons it made the cut, and what we haven't confirmed yet.</p>
+      </div>
+      <div class="cards">
+        <article class="card" data-m="0">
+          <div class="card__img"><img src="img/dhanmondi.svg" alt="Illustration of a cream apartment building with balconies on a leafy Dhanmondi road" width="480" height="300" loading="lazy"></div>
+          <div class="card__body">
+            <p class="card__k">Match 1 of 3</p>
+            <p class="card__score"><b data-to="96">0</b>% match</p>
+            <h3 class="card__t">Road 7A, Dhanmondi</h3>
+            <p class="card__why">3 bed · 1,650 sq ft · 2 schools within 1 km · lake-side walks</p>
+            <p class="card__unsure">Not yet confirmed: whether a car park space is included.</p>
+          </div>
+        </article>
+        <article class="card" data-m="1">
+          <div class="card__img"><img src="img/mirpur.svg" alt="Illustration of a pale green mid-rise block next to the elevated Metro line in Mirpur" width="480" height="300" loading="lazy"></div>
+          <div class="card__body">
+            <p class="card__k">Match 2 of 3</p>
+            <p class="card__score"><b data-to="93">0</b>% match</p>
+            <h3 class="card__t">Section 10, Mirpur</h3>
+            <p class="card__why">3 min walk to Mirpur-10 station · 22 min to Motijheel</p>
+            <p class="card__unsure">Not yet confirmed: piped gas line, or cylinder only.</p>
+          </div>
+        </article>
+        <article class="card" data-m="2">
+          <div class="card__img"><img src="img/uttara.svg" alt="Illustration of a tall terracotta apartment tower by a lake in Uttara" width="480" height="300" loading="lazy"></div>
+          <div class="card__body">
+            <p class="card__k">Match 3 of 3</p>
+            <p class="card__score"><b data-to="91">0</b>% match</p>
+            <h3 class="card__t">Sector 7, Uttara</h3>
+            <p class="card__why">One Metro line straight to Motijheel · lake view from the 8th floor</p>
+            <p class="card__unsure">Not yet confirmed: the developer's hand-over date.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. RANKING -->
+  <section class="fit" id="fit" aria-labelledby="fit-title">
+    <div class="fit__pin">
+      <div class="fit__card">
+        <h2 class="h2" id="fit-title">Ranked by fit. <em>Never by who paid.</em></h2>
+        <p class="sub">On most portals the first result is whoever bought the top slot. Here the order comes only from how well a flat matches your brief. No one can pay to move up.</p>
+        <ol class="rank" id="rank">
+          <li class="rank__row is-promo" style="--i:0"><span class="rank__pct">38%</span><span class="rank__name">Lakeview Towers<small>Hatirjheel</small></span><span class="rank__tag">Paid placement</span></li>
+          <li class="rank__row" style="--i:1"><span class="rank__pct">96%</span><span class="rank__name">Road 7A<small>Dhanmondi</small></span></li>
+          <li class="rank__row" style="--i:2"><span class="rank__pct">93%</span><span class="rank__name">Section 10<small>Mirpur</small></span></li>
+          <li class="rank__row" style="--i:3"><span class="rank__pct">91%</span><span class="rank__name">Sector 7<small>Uttara</small></span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. FOUNDING 100 -->
+  <section class="founding" id="founding" aria-labelledby="founding-title">
+    <div class="founding__head">
+      <h2 class="h2" id="founding-title">One building, 100 flats. <em><b class="js-claimed">37</b> lights already on.</em></h2>
+      <p class="sub">The first 100 members join free. You get in before the wider market, and you help decide what property search in Dhaka should feel like.</p>
+      <p class="meter"><span class="meter__bar"><i style="--p:.37"></i></span><span><b class="js-claimed">37</b> of 100 places claimed</span></p>
+    </div>
+
+    <div class="founding__grid">
+      <ul class="perks">
+        <li><b>First look at new listings.</b> Matches reach you before they reach everyone else.</li>
+        <li><b>Priority matching.</b> Tell us once what you need. We take it from there.</li>
+        <li><b>A say in the roadmap.</b> Vote on features, try new tools early, talk to the team directly.</li>
+        <li><b>Members-only market notes.</b> Short, plain briefings on prices across Dhaka's areas.</li>
+        <li><b>Referral rewards.</b> Every founding member gets a personal invite code.</li>
+      </ul>
+
+      <div class="join" id="join">
+        <div class="tabs" role="tablist" aria-label="Who are you?">
+          <button class="tab is-on" role="tab" id="tab-home" aria-controls="panel-home" aria-selected="true">I'm looking for a home</button>
+          <button class="tab" role="tab" id="tab-agent" aria-controls="panel-agent" aria-selected="false" tabindex="-1">I'm an agent or developer</button>
+        </div>
+
+        <form class="form" id="panel-home" role="tabpanel" aria-labelledby="tab-home" novalidate data-kind="home">
+          <label class="field"><span>Email address</span>
+            <input type="email" name="email" autocomplete="email" placeholder="name@example.com" required>
+            <em class="field__err">Enter an email address like name@example.com.</em>
+          </label>
+          <label class="field"><span>What are you looking for? <i>optional</i></span>
+            <textarea name="brief" rows="2" placeholder="e.g. 3-bed in Dhanmondi or Lalmatia, under ৳1.8 crore, near a school"></textarea>
+          </label>
+          <button class="btn btn--amber btn--block" type="submit">Switch on the lights in flat 38</button>
+          <p class="fine">We only email when something genuinely fits. Leave any time.</p>
+        </form>
+
+        <form class="form" id="panel-agent" role="tabpanel" aria-labelledby="tab-agent" novalidate data-kind="agent" hidden>
+          <p class="offer">The first 100 agencies and developers list with <b>0% fees for 12 months</b>. Placement is never for sale.</p>
+          <div class="field-row">
+            <label class="field"><span>Your name</span><input name="name" autocomplete="name" required><em class="field__err">Enter your name.</em></label>
+            <label class="field"><span>Company</span><input name="agency" autocomplete="organization" required><em class="field__err">Enter your company's name.</em></label>
+          </div>
+          <label class="field"><span>Work email</span>
+            <input type="email" name="email" autocomplete="email" placeholder="rahim@developer.com.bd" required>
+            <em class="field__err">Enter a work email like rahim@developer.com.bd.</em>
+          </label>
+          <button class="btn btn--amber btn--block" type="submit">Request partner access</button>
+          <p class="fine">Listings rank on fit only.</p>
+        </form>
+
+        <div class="done" id="done" hidden tabindex="-1">
+          <p class="done__no">Flat 38</p>
+          <p class="done__t">Your founding place is saved.</p>
+          <p class="done__s">See that? Your light is on. We'll send one email when early access opens. Until then, we'll keep an eye on Dhaka for you.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. FAQ -->
+  <section class="faq" id="faq" aria-labelledby="faq-title">
+    <div class="faq__head">
+      <h2 class="h2" id="faq-title">Questions, <em>answered.</em></h2>
+      <p class="sub">Something else on your mind? <a href="mailto:hello@bashascan.com.bd">hello@bashascan.com.bd</a></p>
+    </div>
+    <div class="faq__list">
+      <details><summary>How is this different from a normal property portal?</summary>
+        <p>On most portals you juggle filters and repeat the same search every few days. With BashaScan you write what you want in plain language, in English or Bangla, like "2-bed flat in Bashundhara under ৳90 lakh with a lift", and we keep running that search for you.</p></details>
+      <details><summary>Which areas do you cover?</summary>
+        <p>We're starting with Dhaka: Dhanmondi, Gulshan, Banani, Uttara, Mirpur, Mohammadpur, Bashundhara and more. Chattogram is next. Founding members help choose what comes after.</p></details>
+      <details><summary>Can I trust what the AI says about a flat?</summary>
+        <p>Every match shows why it was picked and what we still haven't confirmed, like gas connection or hand-over date. The original listing is always one tap away.</p></details>
+      <details><summary>Do you cover rentals as well as buying?</summary>
+        <p>Yes. Tell us whether you want to rent or buy, and your budget in lakh, crore or monthly rent. The brief works the same way.</p></details>
+      <details><summary>Will you call the agent or developer for me?</summary>
+        <p>No. We find the matches and explain them. You decide who to contact, and when.</p></details>
+    </div>
+  </section>
+
+  <!-- 7. FINAL CTA -->
+  <section class="final" id="final" aria-labelledby="final-title">
+    <h2 class="final__t" id="final-title">Find your <em>basha</em>, in your own words.</h2>
+    <form class="final__form" id="finalForm" novalidate>
+      <label class="sr" for="finalBrief">Describe the home you want</label>
+      <input id="finalBrief" placeholder="Describe the home you want…">
+      <a class="btn btn--amber" href="#founding">Claim my place</a>
+    </form>
+    <p class="meter"><span class="meter__bar"><i style="--p:.37"></i></span><span><b class="js-claimed">37</b> of 100 places claimed</span></p>
+  </section>
+</main>
+
+<footer class="foot" id="foot">
+  <div class="foot__cols">
+    <div><h3>Explore</h3><a href="#brief">How it finds</a><a href="#matches">Matches</a><a href="#fit">How it ranks</a></div>
+    <div><h3>Join</h3><a href="#founding">Founding 100</a><a href="#founding" data-tab="tab-agent">For agents &amp; developers</a><a href="#faq">Questions</a></div>
+    <div><h3>Say hello</h3><a href="mailto:hello@bashascan.com.bd">hello@bashascan.com.bd</a><span>Gulshan-2, Dhaka 1212</span></div>
+  </div>
+  <p class="foot__big" aria-hidden="true">Basha<b>Scan</b></p>
+  <div class="foot__base">
+    <span>© 2026 BashaScan Ltd.</span>
+    <span><a href="#">Privacy</a> <a href="#">Terms</a> <a href="#top">Back to top</a></span>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script type="module" src="main.js"></script>
+</body>
+</html>
