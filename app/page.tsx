@@ -31,7 +31,7 @@ export default function Home() {
           <a href="#faq">Questions</a>
         </nav>
         <ThemeSwitch />
-        <a className="btn btn--amber btn--sm" href="#founding">Join the first 100</a>
+        <a className="btn btn--amber btn--sm" href="#founding" aria-label="Join the first 100">Join<span className="hide-sm">&nbsp;the first 100</span></a>
       </header>
 
       <main id="top">

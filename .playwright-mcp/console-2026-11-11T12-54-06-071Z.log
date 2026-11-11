@@ -1,0 +1,328 @@
+[     214ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[     221ms] [LOG] [HMR] connected @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[  408017ms] [ERROR] WebSocket connection to 'ws://localhost:3003/_next/hmr?id=uO_hBAbg2iZlz_SAO4y2V' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_client_0_90u2t._.js:16349
+[  409248ms] [LOG] [HMR] connected @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[  409876ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[  409885ms] [LOG] [HMR] connected @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1182656ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1182918ms] [LOG] [Fast Refresh] done in 321ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1183274ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1183370ms] [LOG] [Fast Refresh] done in 48ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1183541ms] [LOG] [Fast Refresh] done in 48ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1183604ms] [LOG] [Fast Refresh] done in 48ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1183644ms] [LOG] [Fast Refresh] done in 48ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1184101ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1184117ms] [LOG] [Fast Refresh] done in 30ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1184249ms] [LOG] [Fast Refresh] done in 30ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1184311ms] [LOG] [Fast Refresh] done in 30ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1184365ms] [LOG] [Fast Refresh] done in 30ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1185118ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1185131ms] [LOG] [Fast Refresh] done in 42ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1185212ms] [LOG] [Fast Refresh] done in 42ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1185250ms] [LOG] [Fast Refresh] done in 42ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1198764ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1198838ms] [LOG] [Fast Refresh] done in 173ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1198968ms] [LOG] [Fast Refresh] done in 173ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1199084ms] [LOG] [Fast Refresh] done in 173ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1199668ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1199681ms] [LOG] [Fast Refresh] done in 37ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1199763ms] [LOG] [Fast Refresh] done in 37ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1199825ms] [LOG] [Fast Refresh] done in 37ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1200499ms] [LOG] [Fast Refresh] done in 37ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1200678ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1200728ms] [LOG] [Fast Refresh] done in 110ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1200763ms] [LOG] [Fast Refresh] done in 110ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1200940ms] [LOG] [Fast Refresh] done in 110ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1241736ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1241754ms] [LOG] [Fast Refresh] done in 40ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1241821ms] [LOG] [Fast Refresh] done in 40ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1241888ms] [LOG] [Fast Refresh] done in 40ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1262032ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1262046ms] [LOG] [Fast Refresh] done in 44ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1262113ms] [LOG] [Fast Refresh] done in 44ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1262149ms] [LOG] [Fast Refresh] done in 44ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1262741ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1262775ms] [LOG] [Fast Refresh] done in 27ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1262848ms] [LOG] [Fast Refresh] done in 27ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1262882ms] [LOG] [Fast Refresh] done in 27ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1263586ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1263605ms] [LOG] [Fast Refresh] done in 39ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1263628ms] [LOG] [Fast Refresh] done in 39ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1263695ms] [LOG] [Fast Refresh] done in 39ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1273994ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1274033ms] [LOG] [Fast Refresh] done in 36ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1274104ms] [LOG] [Fast Refresh] done in 36ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1274162ms] [LOG] [Fast Refresh] done in 36ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1284315ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1284331ms] [LOG] [Fast Refresh] done in 28ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1284404ms] [LOG] [Fast Refresh] done in 28ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1284455ms] [LOG] [Fast Refresh] done in 28ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1290703ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1290721ms] [LOG] [Fast Refresh] done in 43ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1290813ms] [LOG] [Fast Refresh] done in 64ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1290861ms] [LOG] [Fast Refresh] done in 64ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1290918ms] [LOG] [Fast Refresh] done in 64ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1311939ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1311966ms] [LOG] [Fast Refresh] done in 41ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1312054ms] [LOG] [Fast Refresh] done in 41ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1312120ms] [LOG] [Fast Refresh] done in 41ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1312721ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1312735ms] [LOG] [Fast Refresh] done in 30ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1312782ms] [LOG] [Fast Refresh] done in 30ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1312835ms] [LOG] [Fast Refresh] done in 30ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1313444ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1313504ms] [LOG] [Fast Refresh] done in 27ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1313572ms] [LOG] [Fast Refresh] done in 27ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1332985ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1333015ms] [LOG] [Fast Refresh] done in 44ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1333090ms] [LOG] [Fast Refresh] done in 44ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1333155ms] [LOG] [Fast Refresh] done in 44ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1333715ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1333772ms] [LOG] [Fast Refresh] done in 24ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1333814ms] [LOG] [Fast Refresh] done in 24ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1334541ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1334555ms] [LOG] [Fast Refresh] done in 35ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1334608ms] [LOG] [Fast Refresh] done in 35ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1334718ms] [LOG] [Fast Refresh] done in 35ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1335310ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1335352ms] [LOG] [Fast Refresh] done in 26ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1335395ms] [LOG] [Fast Refresh] done in 26ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1352220ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1352617ms] [LOG] [Fast Refresh] done in 426ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1353219ms] [LOG] [Fast Refresh] done in 784ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1353728ms] [LOG] [Fast Refresh] done in 784ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1354275ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1354652ms] [LOG] [Fast Refresh] done in 129ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1354704ms] [LOG] [Fast Refresh] done in 129ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1355216ms] [LOG] [Fast Refresh] done in 129ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1355360ms] [LOG] [Fast Refresh] done in 129ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1355571ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1355616ms] [ERROR] ./lib/city/engine.js:1389:25
+Error: the name `H` is defined multiple times
+  1387 |
+  1388 |   // labels
+> 1389 |   const W = innerWidth, H = innerHeight;
+       |                         ^
+  1390 |   const lmOn = Math.max(S.hero, S.end) * (1 - S.areas);
+  1391 |   c.TAGS.forEach((t) => {
+  1392 |     let op = (t.el.classList.contains("tag--area") ? S.areas : lmOn) * (1 - S.found);
+
+Ecmascript file had an error
+
+Import traces:
+  Client Component Browser:
+    ./lib/city/engine.js [Client Component Browser]
+    ./components/CityStage.tsx [Client Component Browser]
+    ./components/CityStage.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./lib/city/engine.js [Client Component SSR]
+    ./components/CityStage.tsx [Client Component SSR]
+    ./components/CityStage.tsx [Server Component]
+    ./app/page.tsx [Server Component] @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:1053
+[ 1355617ms] [ERROR] ./lib/city/engine.js:1389:9
+Error: the name `W` is defined multiple times
+  1387 |
+  1388 |   // labels
+> 1389 |   const W = innerWidth, H = innerHeight;
+       |         ^
+  1390 |   const lmOn = Math.max(S.hero, S.end) * (1 - S.areas);
+  1391 |   c.TAGS.forEach((t) => {
+  1392 |     let op = (t.el.classList.contains("tag--area") ? S.areas : lmOn) * (1 - S.found);
+
+Ecmascript file had an error
+
+Import traces:
+  Client Component Browser:
+    ./lib/city/engine.js [Client Component Browser]
+    ./components/CityStage.tsx [Client Component Browser]
+    ./components/CityStage.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./lib/city/engine.js [Client Component SSR]
+    ./components/CityStage.tsx [Client Component SSR]
+    ./components/CityStage.tsx [Server Component]
+    ./app/page.tsx [Server Component] @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:1053
+[ 1355715ms] [ERROR] ./lib/city/engine.js:1389:25
+Error: the name `H` is defined multiple times
+  1387 |
+  1388 |   // labels
+> 1389 |   const W = innerWidth, H = innerHeight;
+       |                         ^
+  1390 |   const lmOn = Math.max(S.hero, S.end) * (1 - S.areas);
+  1391 |   c.TAGS.forEach((t) => {
+  1392 |     let op = (t.el.classList.contains("tag--area") ? S.areas : lmOn) * (1 - S.found);
+
+Ecmascript file had an error
+
+Import traces:
+  Client Component Browser:
+    ./lib/city/engine.js [Client Component Browser]
+    ./components/CityStage.tsx [Client Component Browser]
+    ./components/CityStage.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./lib/city/engine.js [Client Component SSR]
+    ./components/CityStage.tsx [Client Component SSR]
+    ./components/CityStage.tsx [Server Component]
+    ./app/page.tsx [Server Component] @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:1053
+[ 1355715ms] [ERROR] ./lib/city/engine.js:1389:9
+Error: the name `W` is defined multiple times
+  1387 |
+  1388 |   // labels
+> 1389 |   const W = innerWidth, H = innerHeight;
+       |         ^
+  1390 |   const lmOn = Math.max(S.hero, S.end) * (1 - S.areas);
+  1391 |   c.TAGS.forEach((t) => {
+  1392 |     let op = (t.el.classList.contains("tag--area") ? S.areas : lmOn) * (1 - S.found);
+
+Ecmascript file had an error
+
+Import traces:
+  Client Component Browser:
+    ./lib/city/engine.js [Client Component Browser]
+    ./components/CityStage.tsx [Client Component Browser]
+    ./components/CityStage.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./lib/city/engine.js [Client Component SSR]
+    ./components/CityStage.tsx [Client Component SSR]
+    ./components/CityStage.tsx [Server Component]
+    ./app/page.tsx [Server Component] @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:1053
+[ 1355840ms] [ERROR] ./lib/city/engine.js:1389:25
+Error: the name `H` is defined multiple times
+  1387 |
+  1388 |   // labels
+> 1389 |   const W = innerWidth, H = innerHeight;
+       |                         ^
+  1390 |   const lmOn = Math.max(S.hero, S.end) * (1 - S.areas);
+  1391 |   c.TAGS.forEach((t) => {
+  1392 |     let op = (t.el.classList.contains("tag--area") ? S.areas : lmOn) * (1 - S.found);
+
+Ecmascript file had an error
+
+Import traces:
+  Client Component Browser:
+    ./lib/city/engine.js [Client Component Browser]
+    ./components/CityStage.tsx [Client Component Browser]
+    ./components/CityStage.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./lib/city/engine.js [Client Component SSR]
+    ./components/CityStage.tsx [Client Component SSR]
+    ./components/CityStage.tsx [Server Component]
+    ./app/page.tsx [Server Component] @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:1053
+[ 1355840ms] [ERROR] ./lib/city/engine.js:1389:9
+Error: the name `W` is defined multiple times
+  1387 |
+  1388 |   // labels
+> 1389 |   const W = innerWidth, H = innerHeight;
+       |         ^
+  1390 |   const lmOn = Math.max(S.hero, S.end) * (1 - S.areas);
+  1391 |   c.TAGS.forEach((t) => {
+  1392 |     let op = (t.el.classList.contains("tag--area") ? S.areas : lmOn) * (1 - S.found);
+
+Ecmascript file had an error
+
+Import traces:
+  Client Component Browser:
+    ./lib/city/engine.js [Client Component Browser]
+    ./components/CityStage.tsx [Client Component Browser]
+    ./components/CityStage.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./lib/city/engine.js [Client Component SSR]
+    ./components/CityStage.tsx [Client Component SSR]
+    ./components/CityStage.tsx [Server Component]
+    ./app/page.tsx [Server Component] @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:1053
+[ 1355935ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1355989ms] [ERROR] ./lib/city/engine.js:1389:25
+Error: the name `H` is defined multiple times
+  1387 |
+  1388 |   // labels
+> 1389 |   const W = innerWidth, H = innerHeight;
+       |                         ^
+  1390 |   const lmOn = Math.max(S.hero, S.end) * (1 - S.areas);
+  1391 |   c.TAGS.forEach((t) => {
+  1392 |     let op = (t.el.classList.contains("tag--area") ? S.areas : lmOn) * (1 - S.found);
+
+Ecmascript file had an error
+
+Import traces:
+  Client Component Browser:
+    ./lib/city/engine.js [Client Component Browser]
+    ./components/CityStage.tsx [Client Component Browser]
+    ./components/CityStage.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./lib/city/engine.js [Client Component SSR]
+    ./components/CityStage.tsx [Client Component SSR]
+    ./components/CityStage.tsx [Server Component]
+    ./app/page.tsx [Server Component] @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:1053
+[ 1355989ms] [ERROR] ./lib/city/engine.js:1389:9
+Error: the name `W` is defined multiple times
+  1387 |
+  1388 |   // labels
+> 1389 |   const W = innerWidth, H = innerHeight;
+       |         ^
+  1390 |   const lmOn = Math.max(S.hero, S.end) * (1 - S.areas);
+  1391 |   c.TAGS.forEach((t) => {
+  1392 |     let op = (t.el.classList.contains("tag--area") ? S.areas : lmOn) * (1 - S.found);
+
+Ecmascript file had an error
+
+Import traces:
+  Client Component Browser:
+    ./lib/city/engine.js [Client Component Browser]
+    ./components/CityStage.tsx [Client Component Browser]
+    ./components/CityStage.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./lib/city/engine.js [Client Component SSR]
+    ./components/CityStage.tsx [Client Component SSR]
+    ./components/CityStage.tsx [Server Component]
+    ./app/page.tsx [Server Component] @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:1053
+[ 1356169ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1356208ms] [LOG] [Fast Refresh] done in 110ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1356412ms] [LOG] [Fast Refresh] done in 110ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1356506ms] [LOG] [Fast Refresh] done in 110ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1367325ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1367340ms] [LOG] [Fast Refresh] done in 45ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1367420ms] [LOG] [Fast Refresh] done in 45ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1367543ms] [LOG] [Fast Refresh] done in 45ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1374217ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1374231ms] [LOG] [Fast Refresh] done in 34ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1374272ms] [LOG] [Fast Refresh] done in 34ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1374334ms] [LOG] [Fast Refresh] done in 34ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1390790ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1390827ms] [LOG] [Fast Refresh] done in 30ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1390883ms] [LOG] [Fast Refresh] done in 30ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1390942ms] [LOG] [Fast Refresh] done in 30ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1391587ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1391626ms] [LOG] [Fast Refresh] done in 30ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1391655ms] [LOG] [Fast Refresh] done in 30ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1391714ms] [LOG] [Fast Refresh] done in 30ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1392370ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1392425ms] [LOG] [Fast Refresh] done in 26ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1392507ms] [LOG] [Fast Refresh] done in 26ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1393200ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1393243ms] [LOG] [Fast Refresh] done in 28ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1393279ms] [LOG] [Fast Refresh] done in 28ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1393991ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1394028ms] [LOG] [Fast Refresh] done in 31ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1394060ms] [LOG] [Fast Refresh] done in 31ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1394111ms] [LOG] [Fast Refresh] done in 31ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1399375ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1399450ms] [LOG] [Fast Refresh] done in 26ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1399486ms] [LOG] [Fast Refresh] done in 26ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1421766ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1421814ms] [LOG] [Fast Refresh] done in 0ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[ 1421949ms] [LOG] [Fast Refresh] done in 0ms @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
