@@ -82,3 +82,28 @@ export const faq = [
   ],
   ["Will you call the agent or developer for me?", "No. We find the matches and explain them. You decide who to contact, and when."],
 ];
+
+// "Explore Dhaka" chips: where the camera flies (map units), how far out (r), how high (el°) and from which side (az°)
+export const exploreAreas = [
+  { id: "sangsad", name: "Sangsad Bhaban", bn: "সংসদ ভবন", x: -60, z: -80, r: 150, el: 24, az: 20 },
+  { id: "du", name: "Dhaka University", bn: "ঢাকা বিশ্ববিদ্যালয়", x: -25, z: 105, r: 150, el: 26, az: -10 },
+  { id: "olddhaka", name: "Old Dhaka", bn: "পুরান ঢাকা", x: -40, z: 195, r: 190, el: 26, az: -15 },
+  { id: "motijheel", name: "Motijheel", bn: "মতিঝিল", x: 115, z: 105, r: 150, el: 26, az: -30 },
+  { id: "hatirjheel", name: "Hatirjheel", bn: "হাতিরঝিল", x: 112, z: -22, r: 175, el: 30, az: 10 },
+  { id: "gulshan", name: "Gulshan & Banani", bn: "গুলশান ও বনানী", x: 130, z: -140, r: 190, el: 28, az: 10 },
+  { id: "dhanmondi", name: "Dhanmondi", bn: "ধানমন্ডি", x: -110, z: 25, r: 150, el: 28, az: -20 },
+  { id: "nsu", name: "Bashundhara · NSU", bn: "বসুন্ধরা", x: 278, z: -200, r: 130, el: 24, az: 10 },
+  { id: "brac", name: "Badda · BRAC", bn: "বাড্ডা", x: 232, z: -46, r: 170, el: 26, az: -25 },
+  { id: "ewu", name: "Aftabnagar · EWU", bn: "আফতাবনগর", x: 315, z: 15, r: 130, el: 24, az: -20 },
+  { id: "uttara", name: "Uttara & Airport", bn: "উত্তরা", x: 60, z: -280, r: 230, el: 26, az: 0 },
+  { id: "mirpur", name: "Mirpur", bn: "মিরপুর", x: -160, z: -170, r: 170, el: 28, az: 10 },
+  { id: "savar", name: "Savar Memorial", bn: "স্মৃতিসৌধ", x: -318, z: -58, r: 110, el: 20, az: 20 },
+];
+
+// The scroll fly-over after the founding building: each stop is an exploreAreas id
+export const flyover = [
+  { id: "hatirjheel", name: "Hatirjheel", bn: "হাতিরঝিল", line: "The lake, its loop roads and lit bridges, between Tejgaon and Rampura." },
+  { id: "brac", name: "Badda · BRAC University", bn: "বাড্ডা", line: "The vertical campus: a park underneath, classrooms floating above." },
+  { id: "ewu", name: "Aftabnagar · East West University", bn: "আফতাবনগর", line: "Newer blocks east of Rampura, out toward the Balu river." },
+  { id: "nsu", name: "Bashundhara · North South University", bn: "বসুন্ধরা", line: "Wide planned roads and Dhaka's busiest private campus." },
+];

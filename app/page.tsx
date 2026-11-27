@@ -3,7 +3,7 @@ import ThemeSwitch from "@/components/ThemeSwitch";
 import JoinForm from "@/components/JoinForm";
 import FinalForm from "@/components/FinalForm";
 import { Claimed, Meter } from "@/components/Claimed";
-import { brand, brief, matches, promoted, perks, faq } from "@/lib/content";
+import { brand, brief, matches, promoted, perks, faq, exploreAreas, flyover } from "@/lib/content";
 
 function Taka({ text }: { text: string }) {
   // Instrument Serif has no ৳ glyph: set it in the Bangla face
@@ -50,6 +50,15 @@ export default function Home() {
             </div>
           </div>
           <p className="hero__hint"><span className="hint__mouse" />Tap any building to scan it. Scroll, and watch Dhaka narrow down.</p>
+          <nav className="explore" aria-label="Explore an area of Dhaka" hidden>
+            <span className="explore__k">Fly to</span>
+            {exploreAreas.map((a) => (
+              <button className="chip" type="button" data-area={a.id} aria-pressed="false" key={a.id}>
+                {a.name}<small lang="bn">{a.bn}</small>
+              </button>
+            ))}
+            <span className="explore__hint">Scroll or press Esc to return</span>
+          </nav>
         </section>
 
         {/* 2. Brief: the city filters itself clause by clause */}
@@ -127,6 +136,23 @@ export default function Home() {
           <div className="founding__grid">
             <ul className="perks">{perks.map(([b, t]) => <li key={b}><b>{b}</b> {t}</li>)}</ul>
             <JoinForm />
+          </div>
+        </section>
+
+        {/* 5b. Fly-over: the camera travels through the newer parts of the city */}
+        <section className="tourx" id="tour" aria-labelledby="tour-title">
+          <div className="tourx__pin">
+            <div className="tourx__card">
+              <h2 className="eyebrow" id="tour-title">Dhaka, area by area</h2>
+              <ol className="tourx__stops">
+                {flyover.map((s, i) => (
+                  <li className="stop" data-stop={i} key={s.id}>
+                    <p className="stop__name">{s.name}<small lang="bn">{s.bn}</small></p>
+                    <p className="stop__line">{s.line}</p>
+                  </li>
+                ))}
+              </ol>
+            </div>
           </div>
         </section>
 

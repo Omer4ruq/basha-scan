@@ -182,6 +182,20 @@ main a, main button, main input, main textarea, main summary, main form, main .c
 .hero__cta { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; opacity: 0; animation: fade 1s .7s forwards; }
 @keyframes fade { to { opacity: 1; } }
 .hero__hint { position: relative; margin: 56px 0 0; display: flex; align-items: center; gap: 12px; font-size: 13px; color: var(--ink-3); }
+/* Explore Dhaka: chips that fly the camera; the hero copy steps aside while a flight is on */
+.explore { position: relative; display: flex; align-items: center; gap: 8px; margin: 18px calc(var(--gut) * -1) 0; padding: 4px var(--gut) 6px; overflow-x: auto; scrollbar-width: none; }
+.explore[hidden] { display: none; }
+.explore::-webkit-scrollbar { display: none; }
+.explore__k { flex: none; font: 600 11px/1 var(--sans); text-transform: uppercase; letter-spacing: .16em; color: var(--amber); margin-right: 4px; }
+.explore__hint { flex: none; font-size: 12px; color: var(--ink-3); opacity: 0; transition: opacity .4s; padding-left: 6px; }
+.chip { flex: none; display: inline-flex; align-items: baseline; gap: 7px; min-height: 44px; padding: 0 15px; border-radius: 99px; border: 1px solid var(--line); background: var(--panel); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); color: var(--ink); font: 500 13.5px/44px var(--sans); cursor: pointer; transition: background .25s, border-color .25s, color .25s; }
+.chip small { font: 500 11.5px/1 var(--bn); color: var(--ink-3); }
+.chip:hover { border-color: var(--amber); }
+.chip[aria-pressed="true"] { background: var(--amber); border-color: var(--amber); color: var(--amber-ink); }
+.chip[aria-pressed="true"] small { color: var(--amber-ink); opacity: .7; }
+.hero__inner, .hero__hint, .hero::before { transition: opacity .6s ease; }
+.is-exploring .hero__inner, .is-exploring .hero__hint, .is-exploring .hero::before { opacity: 0; pointer-events: none; }
+.is-exploring .explore__hint { opacity: 1; }
 .hint__mouse { width: 18px; height: 28px; border: 1.5px solid var(--ink-3); border-radius: 10px; position: relative; flex: none; }
 .hint__mouse::after { content: ""; position: absolute; left: 50%; top: 5px; width: 2px; height: 6px; margin-left: -1px; background: var(--ink-3); border-radius: 2px; animation: wheel 1.8s infinite; }
 @media (hover: none) {
@@ -198,6 +212,16 @@ main a, main button, main input, main textarea, main summary, main form, main .c
 .brief__pin, .matches__pin, .fit__pin { position: sticky; top: 0; height: 100svh; display: flex; padding: 100px var(--gut) 40px; }
 
 .brief__pin { align-items: flex-end; }
+.tourx { height: 520vh; } /* four stops after the founding building */
+.tourx__pin { position: sticky; top: 0; height: 100svh; display: flex; align-items: flex-end; padding: 100px var(--gut) 40px; }
+.tourx__card { width: min(440px, 100%); background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 24px 28px; backdrop-filter: blur(18px) saturate(1.2); -webkit-backdrop-filter: blur(18px) saturate(1.2); box-shadow: var(--shadow); }
+.tourx__card .eyebrow { margin-bottom: 12px; }
+.tourx__stops { list-style: none; margin: 0; padding: 0; display: grid; }
+.stop { grid-area: 1 / 1; opacity: 0; transform: translateY(14px); transition: opacity .5s ease, transform .6s cubic-bezier(.2,.8,.2,1); }
+.stop.is-on { opacity: 1; transform: none; }
+.stop__name { font: 500 clamp(24px, 2.4vw, 32px)/1.1 var(--sans); letter-spacing: -.02em; margin: 0 0 8px; }
+.stop__name small { display: block; font: 500 14px/1.3 var(--bn); color: var(--ink-3); margin-top: 4px; letter-spacing: 0; }
+.stop__line { margin: 0; color: var(--ink-2); font-size: 15px; }
 .brief__card {
   width: min(560px, 100%); background: var(--panel); border: 1px solid var(--line); border-radius: var(--r);
   padding: 30px 32px; backdrop-filter: blur(18px) saturate(1.2); -webkit-backdrop-filter: blur(18px) saturate(1.2);
