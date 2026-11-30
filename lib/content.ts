@@ -118,4 +118,8 @@ export const chittagongAreas = [
   { id: "kotwali", name: "Kotwali & Andarkilla", bn: "কোতোয়ালী", x: 60, z: 108, r: 150, el: 28, az: -10 },
   { id: "port", name: "Port & Karnaphuli", bn: "বন্দর", x: -10, z: 255, r: 170, el: 26, az: 40 },
   { id: "patenga", name: "Patenga Beach & Airport", bn: "পতেঙ্গা", x: -70, z: 500, r: 220, el: 26, az: 30 },
+  { id: "station", name: "Station & Batali Hill", bn: "স্টেশন", x: 10, z: 95, r: 140, el: 26, az: 25 },
+  { id: "shahamanat", name: "Shah Amanat Bridge", bn: "শাহ আমানত সেতু", x: 140, z: 95, r: 150, el: 24, az: -30 },
+  { id: "foys", name: "Foy's Lake & Khulshi", bn: "ফয়েস লেক", x: -85, z: -40, r: 150, el: 28, az: 30 },
+  { id: "cu", name: "University of Chittagong", bn: "চবি", x: -135, z: -470, r: 190, el: 30, az: 15 },
 ];
