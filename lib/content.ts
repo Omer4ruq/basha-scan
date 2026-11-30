@@ -113,6 +113,8 @@ export const flyover = [
 
 // Chattogram's "Fly to" chips (map units: GEC Circle at 0,0, ~40 units per km, +z south)
 export const chittagongAreas = [
+  { id: "premier", name: "Premier University", bn: "প্রিমিয়ার", x: 32, z: 10, r: 95, el: 30, az: 200 }, // from O.R. Nizam Road, looking at the GEC gate
+  { id: "premierlaw", name: "Premier Law, Hazari Lane", bn: "প্রিমিয়ার আইন", x: 88, z: 100, r: 90, el: 30, az: -20 },
   { id: "gec", name: "GEC & O.R. Nizam Rd", bn: "জিইসি", x: 15, z: 0, r: 160, el: 28, az: 10 },
   { id: "agrabad", name: "Agrabad", bn: "আগ্রাবাদ", x: -40, z: 150, r: 170, el: 28, az: 15 },
   { id: "kotwali", name: "Kotwali & Andarkilla", bn: "কোতোয়ালী", x: 60, z: 108, r: 150, el: 28, az: -10 },
