@@ -1,0 +1,244 @@
+- generic [active] [ref=f5e1]:
+  - link "Skip to sign-up" [ref=f5e2] [cursor=pointer]:
+    - /url: "#founding"
+  - banner [ref=f5e4]:
+    - link "BashaScan home" [ref=f5e5] [cursor=pointer]:
+      - /url: "#top"
+      - generic [ref=f5e10]: BashaScan
+      - generic [ref=f5e11]: বাসা
+    - navigation "Main" [ref=f5e12]:
+      - link "How it finds" [ref=f5e13] [cursor=pointer]:
+        - /url: "#brief"
+      - link "Matches" [ref=f5e14] [cursor=pointer]:
+        - /url: "#matches"
+      - link "How it ranks" [ref=f5e15] [cursor=pointer]:
+        - /url: "#fit"
+      - link "Questions" [ref=f5e16] [cursor=pointer]:
+        - /url: "#faq"
+    - switch "Daytime Dhaka" [ref=f5e17] [cursor=pointer]
+    - link "Join the first 100" [ref=f5e25] [cursor=pointer]:
+      - /url: "#founding"
+      - text: Join
+      - generic [ref=f5e26]: the first 100
+  - main:
+    - region "Describe it once. We'll keep looking.":
+      - generic:
+        - paragraph:
+          - generic: Dhaka, this morning. Founding access is open.
+        - heading "Describe it once. We'll keep looking." [level=1]:
+          - generic: Describe it once.
+          - generic:
+            - generic:
+              - text: We'll keep
+              - emphasis: looking.
+        - paragraph: Tell us the flat you want, in your own words. BashaScan checks every Dhaka listing, every day, and lets you know the moment one fits.
+        - generic:
+          - link "Claim a free founding place" [ref=f5e27] [cursor=pointer]:
+            - /url: "#founding"
+          - paragraph:
+            - generic: 37 of 100 places claimed
+      - paragraph: Tap any building to scan it. Drag the map to look around (two fingers on a phone). Scroll, and watch Dhaka narrow down.
+    - region "One sentence. All of Dhaka, filtered.":
+      - generic [ref=f5e28]:
+        - heading "One sentence. All of Dhaka, filtered." [level=2] [ref=f5e29]
+        - paragraph [ref=f5e30]:
+          - text: “I want
+          - generic [ref=f5e31]: 3 bedrooms,
+          - generic [ref=f5e32]: a lift and generator backup,
+          - generic [ref=f5e34]:
+            - text: under
+            - generic [ref=f5e35]: ৳1.5 crore,
+          - generic [ref=f5e36]: 30 min to Motijheel by Metro,
+          - generic [ref=f5e37]: close to a good school.”
+        - generic [ref=f5e38]:
+          - generic [ref=f5e39]: "0"
+          - generic [ref=f5e40]: buildings in this modelstill in the running
+        - list [aria-hidden] [ref=f5e41]:
+          - listitem [ref=f5e42]
+          - listitem [ref=f5e43]
+          - listitem [ref=f5e44]
+          - listitem [ref=f5e45]
+          - listitem [ref=f5e46]
+    - region "Three flats left. Each one tells you why.":
+      - generic:
+        - generic:
+          - heading "Three flats left. Each one tells you why." [level=2]:
+            - text: Three flats left.
+            - emphasis: Each one tells you why.
+          - paragraph: Every match arrives with a score, the reasons it made the cut, and what we haven't confirmed yet.
+        - generic:
+          - article [ref=f5e47]:
+            - img "Illustration of a cream apartment building with balconies on a leafy Dhanmondi road" [ref=f5e49]
+            - generic [ref=f5e50]:
+              - paragraph [ref=f5e51]: Match 1 of 3
+              - paragraph [ref=f5e52]: 0% match
+              - heading "Road 7A, Dhanmondi" [level=3] [ref=f5e53]
+              - paragraph [ref=f5e54]: 3 bed · 1,650 sq ft · 2 schools within 1 km · lake-side walks
+              - paragraph [ref=f5e55]: "? Not yet confirmed: whether a car park space is included."
+          - article [ref=f5e56]:
+            - img "Illustration of a pale green mid-rise block next to the elevated Metro line in Mirpur" [ref=f5e58]
+            - generic [ref=f5e59]:
+              - paragraph [ref=f5e60]: Match 2 of 3
+              - paragraph [ref=f5e61]: 0% match
+              - heading "Section 10, Mirpur" [level=3] [ref=f5e62]
+              - paragraph [ref=f5e63]: 3 min walk to Mirpur-10 station · 22 min to Motijheel
+              - paragraph [ref=f5e64]: "? Not yet confirmed: piped gas line, or cylinder only."
+          - article [ref=f5e65]:
+            - img "Illustration of a tall terracotta apartment tower by a lake in Uttara" [ref=f5e67]
+            - generic [ref=f5e68]:
+              - paragraph [ref=f5e69]: Match 3 of 3
+              - paragraph [ref=f5e70]: 0% match
+              - heading "Sector 7, Uttara" [level=3] [ref=f5e71]
+              - paragraph [ref=f5e72]: One Metro line straight to Motijheel · lake view from the 8th floor
+              - paragraph [ref=f5e73]: "? Not yet confirmed: the developer's hand-over date."
+    - region "Ranked by fit. Never by who paid.":
+      - generic [ref=f5e74]:
+        - heading [level=2] [ref=f5e75]:
+          - text: Ranked by fit.
+          - emphasis [ref=f5e76]: Never by who paid.
+        - paragraph [ref=f5e77]: On most portals the first result is whoever bought the top slot. Here the order comes only from how well a flat matches your brief. No one can pay to move up.
+        - list [ref=f5e78]:
+          - listitem [ref=f5e79]:
+            - generic [ref=f5e80]: 38%
+            - generic [ref=f5e81]:
+              - text: Lakeview Towers
+              - generic [ref=f5e82]: Hatirjheel
+            - generic [ref=f5e83]: Paid placement
+          - listitem [ref=f5e84]:
+            - generic [ref=f5e85]: 96%
+            - generic [ref=f5e86]:
+              - text: Road 7A
+              - generic [ref=f5e87]: Dhanmondi
+          - listitem [ref=f5e88]:
+            - generic [ref=f5e89]: 93%
+            - generic [ref=f5e90]:
+              - text: Section 10
+              - generic [ref=f5e91]: Mirpur
+          - listitem [ref=f5e92]:
+            - generic [ref=f5e93]: 91%
+            - generic [ref=f5e94]:
+              - text: Sector 7
+              - generic [ref=f5e95]: Uttara
+    - region "One building, 100 flats. 37 lights already on.":
+      - generic:
+        - heading "One building, 100 flats. 37 lights already on." [level=2]:
+          - text: One building, 100 flats.
+          - emphasis: 37 lights already on.
+        - paragraph: The first 100 members join free. You get in before the wider market, and you help decide what property search in Dhaka should feel like.
+        - paragraph:
+          - generic: 37 of 100 places claimed
+      - generic:
+        - list:
+          - listitem: First look at new listings. Matches reach you before they reach everyone else.
+          - listitem: Priority matching. Tell us once what you need. We take it from there.
+          - listitem: A say in the roadmap. Vote on features, try new tools early, talk to the team directly.
+          - listitem: Members-only market notes. Short, plain briefings on prices across Dhaka's areas.
+          - listitem: Referral rewards. Every founding member gets a personal invite code.
+        - generic [ref=f5e96]:
+          - tablist "Who are you?" [ref=f5e97]:
+            - tab "I'm looking for a home" [selected] [ref=f5e98] [cursor=pointer]
+            - tab "I'm an agent or developer" [ref=f5e99] [cursor=pointer]
+          - tabpanel "I'm looking for a home" [ref=f5e100]:
+            - generic [ref=f5e101]:
+              - generic [ref=f5e102]: Email address
+              - textbox "Email address" [ref=f5e103]:
+                - /placeholder: name@example.com
+            - generic [ref=f5e104]:
+              - generic [ref=f5e105]: What are you looking for? optional
+              - textbox "What are you looking for? optional" [ref=f5e106]:
+                - /placeholder: e.g. 3-bed in Dhanmondi or Lalmatia, under ৳1.8 crore, near a school
+            - button "Switch on the lights in flat 38" [ref=f5e107] [cursor=pointer]
+            - paragraph [ref=f5e108]: We only email when something genuinely fits. Leave any time.
+    - region "Dhaka, area by area":
+      - generic:
+        - generic:
+          - heading "Dhaka, area by area" [level=2]
+          - list:
+            - listitem:
+              - paragraph:
+                - text: Hatirjheel
+                - generic: হাতিরঝিল
+              - paragraph: The lake, its loop roads and lit bridges, between Tejgaon and Rampura.
+            - listitem:
+              - paragraph:
+                - text: Badda · BRAC University
+                - generic: বাড্ডা
+              - paragraph: "The vertical campus: a park underneath, classrooms floating above."
+            - listitem:
+              - paragraph:
+                - text: Aftabnagar · East West University
+                - generic: আফতাবনগর
+              - paragraph: Newer blocks east of Rampura, out toward the Balu river.
+            - listitem:
+              - paragraph:
+                - text: Bashundhara · North South University
+                - generic: বসুন্ধরা
+              - paragraph: Wide planned roads and Dhaka's busiest private campus.
+    - region "Questions, answered.":
+      - generic:
+        - heading "Questions, answered." [level=2]:
+          - text: Questions,
+          - emphasis: answered.
+        - paragraph:
+          - text: Something else on your mind?
+          - link "hello@bashascan.com.bd" [ref=f5e109] [cursor=pointer]:
+            - /url: mailto:hello@bashascan.com.bd
+      - generic:
+        - group [ref=f5e110]:
+          - generic "How is this different from a normal property portal? +" [ref=f5e111] [cursor=pointer]
+        - group [ref=f5e112]:
+          - generic "Which areas do you cover? +" [ref=f5e113] [cursor=pointer]
+        - group [ref=f5e114]:
+          - generic "Can I trust what the AI says about a flat? +" [ref=f5e115] [cursor=pointer]
+        - group [ref=f5e116]:
+          - generic "Do you cover rentals as well as buying? +" [ref=f5e117] [cursor=pointer]
+        - group [ref=f5e118]:
+          - generic "Will you call the agent or developer for me? +" [ref=f5e119] [cursor=pointer]
+    - region "Find your basha, in your own words.":
+      - heading "Find your basha, in your own words." [level=2]:
+        - text: Find your
+        - emphasis: basha
+        - text: ", in your own words."
+      - generic [ref=f5e120]:
+        - generic [ref=f5e121]: Describe the home you want
+        - textbox "Describe the home you want" [ref=f5e122]:
+          - /placeholder: Describe the home you want…
+        - link "Claim my place" [ref=f5e123] [cursor=pointer]:
+          - /url: "#founding"
+      - paragraph:
+        - generic: 37 of 100 places claimed
+  - contentinfo [ref=f5e124]:
+    - generic [ref=f5e125]:
+      - generic [ref=f5e126]:
+        - heading "Explore" [level=3] [ref=f5e127]
+        - link "How it finds" [ref=f5e128] [cursor=pointer]:
+          - /url: "#brief"
+        - link "Matches" [ref=f5e129] [cursor=pointer]:
+          - /url: "#matches"
+        - link "How it ranks" [ref=f5e130] [cursor=pointer]:
+          - /url: "#fit"
+      - generic [ref=f5e131]:
+        - heading "Join" [level=3] [ref=f5e132]
+        - link "Founding 100" [ref=f5e133] [cursor=pointer]:
+          - /url: "#founding"
+        - link "For agents & developers" [ref=f5e134] [cursor=pointer]:
+          - /url: "#founding"
+        - link "Questions" [ref=f5e135] [cursor=pointer]:
+          - /url: "#faq"
+      - generic [ref=f5e136]:
+        - heading "Say hello" [level=3] [ref=f5e137]
+        - link "hello@bashascan.com.bd" [ref=f5e138] [cursor=pointer]:
+          - /url: mailto:hello@bashascan.com.bd
+        - generic [ref=f5e139]: Gulshan-2, Dhaka 1212
+    - paragraph [aria-hidden] [ref=f5e140]: BashaScan
+    - generic [ref=f5e141]:
+      - generic [ref=f5e142]: © 2026 BashaScan Ltd.
+      - generic [ref=f5e143]:
+        - link "Privacy" [ref=f5e144] [cursor=pointer]:
+          - /url: "#"
+        - link "Terms" [ref=f5e145] [cursor=pointer]:
+          - /url: "#"
+        - link "Back to top" [ref=f5e146] [cursor=pointer]:
+          - /url: "#top"
+  - button "Open Next.js Dev Tools" [ref=f5e152] [cursor=pointer]
+  - alert [ref=f5e156]
