@@ -1,0 +1,67 @@
+[       2ms] [LOG] [Fast Refresh] done in 80ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[      52ms] [LOG] [Fast Refresh] done in 80ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[     105ms] [LOG] [Fast Refresh] done in 80ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[     194ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[     206ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[  100179ms] [ERROR] ./lib/city/dhaka.js:831:1
+Error: Unexpected token `}`. Expected yield, an identifier, [ or {
+  829 |     khilgaon: "Family streets, good value", banasree: "Planned blocks, quiet streets past the khal", diabari: "Open, green, by the Metro de...
+  830 |   }},
+> 831 | };
+      | ^
+  832 |
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./lib/city/dhaka.js [Client Component Browser]
+    ./lib/city/engine.js [Client Component Browser]
+    ./components/CityStage.tsx [Client Component Browser]
+    ./components/CityStage.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./lib/city/dhaka.js [Client Component SSR]
+    ./lib/city/engine.js [Client Component SSR]
+    ./components/CityStage.tsx [Client Component SSR]
+    ./components/CityStage.tsx [Server Component]
+    ./app/page.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:1053
+[  100210ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[  100248ms] [ERROR] ./lib/city/dhaka.js:831:1
+Error: Unexpected token `}`. Expected yield, an identifier, [ or {
+  829 |     khilgaon: "Family streets, good value", banasree: "Planned blocks, quiet streets past the khal", diabari: "Open, green, by the Metro de...
+  830 |   }},
+> 831 | };
+      | ^
+  832 |
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./lib/city/dhaka.js [Client Component Browser]
+    ./lib/city/engine.js [Client Component Browser]
+    ./components/CityStage.tsx [Client Component Browser]
+    ./components/CityStage.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./lib/city/dhaka.js [Client Component SSR]
+    ./lib/city/engine.js [Client Component SSR]
+    ./components/CityStage.tsx [Client Component SSR]
+    ./components/CityStage.tsx [Server Component]
+    ./app/page.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:1053
+[  109316ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[  109385ms] [LOG] [Fast Refresh] done in 140ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[  109392ms] [LOG] [Fast Refresh] done in 140ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[  109428ms] [LOG] [Fast Refresh] done in 140ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[  109468ms] [LOG] [Fast Refresh] done in 140ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[  109534ms] [LOG] [Fast Refresh] done in 140ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[  109578ms] [LOG] [Fast Refresh] done in 140ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[  109809ms] [LOG] [Fast Refresh] done in 140ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[  122234ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[  122261ms] [LOG] [Fast Refresh] done in 73ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[  122317ms] [LOG] [Fast Refresh] done in 73ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[  122404ms] [LOG] [Fast Refresh] done in 73ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[  122536ms] [LOG] [Fast Refresh] done in 73ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777

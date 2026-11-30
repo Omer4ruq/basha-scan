@@ -1,0 +1,463 @@
+- generic [active] [ref=f33e1]:
+  - link "Skip to sign-up" [ref=f33e2] [cursor=pointer]:
+    - /url: "#founding"
+  - generic [aria-hidden]:
+    - generic:
+      - text: Uttara
+      - generic: উত্তরা
+    - generic:
+      - text: Mirpur
+      - generic: মিরপুর
+    - generic:
+      - text: Banani
+      - generic: বনানী
+    - generic:
+      - text: Gulshan
+      - generic: গুলশান
+    - generic:
+      - text: Bashundhara
+      - generic: বসুন্ধরা
+    - generic:
+      - text: Tejgaon
+      - generic: তেজগাঁও
+    - generic:
+      - text: Mohammadpur
+      - generic: মোহাম্মদপুর
+    - generic:
+      - text: Dhanmondi
+      - generic: ধানমন্ডি
+    - generic:
+      - text: Motijheel
+      - generic: মতিঝিল
+    - generic:
+      - text: Old Dhaka
+      - generic: পুরান ঢাকা
+    - generic:
+      - text: Badda
+      - generic: বাড্ডা
+    - generic:
+      - text: Jatrabari
+      - generic: যাত্রাবাড়ী
+    - generic:
+      - text: Mohakhali
+      - generic: মহাখালী
+    - generic:
+      - text: Rampura
+      - generic: রামপুরা
+    - generic:
+      - text: Aftabnagar
+      - generic: আফতাবনগর
+    - generic:
+      - text: Khilgaon
+      - generic: খিলগাঁও
+    - generic:
+      - text: Diabari
+      - generic: দিয়াবাড়ি
+    - generic:
+      - text: Banasree
+      - generic: বনশ্রী
+    - generic:
+      - text: Purbachal Rd
+      - generic: পূর্বাচল
+    - generic:
+      - text: Jatiya Sangsad Bhaban
+      - generic: জাতীয় সংসদ ভবন
+    - generic:
+      - text: Shaheed Minar
+      - generic: শহীদ মিনার
+    - generic:
+      - text: Ahsan Manzil
+      - generic: আহসান মঞ্জিল
+    - generic:
+      - text: Metro Rail
+      - generic: মেট্রোরেল
+    - generic:
+      - text: Hatirjheel
+      - generic: হাতিরঝিল
+    - generic:
+      - text: Curzon Hall
+      - generic: কার্জন হল
+    - generic:
+      - text: Lalbagh Fort
+      - generic: লালবাগ কেল্লা
+    - generic:
+      - text: Kamalapur Station
+      - generic: কমলাপুর রেলস্টেশন
+    - generic:
+      - text: Sadarghat
+      - generic: সদরঘাট
+    - generic:
+      - text: Baitul Mukarram
+      - generic: বায়তুল মোকাররম
+    - generic:
+      - text: Shahjalal Airport
+      - generic: শাহজালাল বিমানবন্দর
+    - generic:
+      - text: Shapla Chattar
+      - generic: শাপলা চত্বর
+    - generic:
+      - text: Star Mosque
+      - generic: তারা মসজিদ
+    - generic:
+      - text: Bangabandhu National Stadium
+      - generic: বঙ্গবন্ধু জাতীয় স্টেডিয়াম
+    - generic:
+      - text: Sher-e-Bangla Cricket Stadium
+      - generic: শেরেবাংলা জাতীয় ক্রিকেট স্টেডিয়াম
+    - generic:
+      - text: Buddhist Monastery, Merul Badda
+      - generic: আন্তর্জাতিক বৌদ্ধ বিহার
+    - generic:
+      - text: Aftabnagar Gate
+      - generic: আফতাবনগর গেট
+    - generic:
+      - text: Rampura Bridge
+      - generic: রামপুরা ব্রিজ
+    - generic:
+      - text: BTV Bhaban
+      - generic: বিটিভি ভবন
+    - generic:
+      - text: Bashundhara City
+      - generic: বসুন্ধরা সিটি
+    - generic:
+      - text: Jamuna Future Park
+      - generic: যমুনা ফিউচার পার্ক
+    - generic:
+      - text: Kuril Flyover
+      - generic: কুড়িল ফ্লাইওভার
+    - generic:
+      - text: Elevated Expressway
+      - generic: এক্সপ্রেসওয়ে
+    - generic:
+      - text: Dhanmondi Lake
+      - generic: ধানমন্ডি লেক
+    - generic:
+      - text: Bangabhaban
+      - generic: বঙ্গভবন
+    - generic:
+      - text: Gonobhaban
+      - generic: গণভবন
+    - generic:
+      - text: Bijoy Sarani
+      - generic: বিজয় সরণি
+    - generic:
+      - text: Novotheatre
+      - generic: নভোথিয়েটার
+    - generic:
+      - text: South Plaza
+      - generic: দক্ষিণ প্লাজা
+    - generic:
+      - text: Buriganga
+      - generic: বুড়িগঙ্গা
+    - generic:
+      - text: Smriti Soudho, Savar
+      - generic: জাতীয় স্মৃতিসৌধ
+    - generic:
+      - text: North South University
+      - generic: নর্থ সাউথ বিশ্ববিদ্যালয়
+    - generic:
+      - text: BRAC University
+      - generic: ব্র্যাক বিশ্ববিদ্যালয়
+    - generic:
+      - text: East West University
+      - generic: ইস্ট ওয়েস্ট বিশ্ববিদ্যালয়
+    - generic:
+      - text: Hatirjheel Amphitheatre
+      - generic: হাতিরঝিল অ্যাম্ফিথিয়েটার
+    - generic:
+      - text: Bangladesh Bank
+      - generic: বাংলাদেশ ব্যাংক
+  - banner [ref=f33e4]:
+    - link "BashaScan home" [ref=f33e5] [cursor=pointer]:
+      - /url: "#top"
+      - generic [ref=f33e10]: BashaScan
+      - generic [ref=f33e11]: বাসা
+    - navigation "Main" [ref=f33e12]:
+      - link "How it finds" [ref=f33e13] [cursor=pointer]:
+        - /url: "#brief"
+      - link "Matches" [ref=f33e14] [cursor=pointer]:
+        - /url: "#matches"
+      - link "How it ranks" [ref=f33e15] [cursor=pointer]:
+        - /url: "#fit"
+      - link "Questions" [ref=f33e16] [cursor=pointer]:
+        - /url: "#faq"
+    - group "City" [ref=f33e17]:
+      - button "Dhaka" [pressed] [ref=f33e18] [cursor=pointer]
+      - button "Chattogram" [ref=f33e19] [cursor=pointer]
+    - switch "Daytime Dhaka" [ref=f33e20] [cursor=pointer]
+    - link "Join the first 100" [ref=f33e28] [cursor=pointer]:
+      - /url: "#founding"
+      - text: Join
+      - generic [ref=f33e29]: the first 100
+  - main:
+    - region "Describe it once. We'll keep looking.":
+      - generic:
+        - paragraph:
+          - generic: Dhaka, this morning. Founding access is open.
+        - heading "Describe it once. We'll keep looking." [level=1]:
+          - generic: Describe it once.
+          - generic:
+            - generic:
+              - text: We'll keep
+              - emphasis: looking.
+        - paragraph: Tell us the flat you want, in your own words. BashaScan checks every Dhaka listing, every day, and lets you know the moment one fits.
+        - generic:
+          - link "Claim a free founding place" [ref=f33e30] [cursor=pointer]:
+            - /url: "#founding"
+          - paragraph:
+            - generic: 37 of 100 places claimed
+      - paragraph: Tap any building to scan it. Drag the map to look around (two fingers on a phone). Scroll, and watch Dhaka narrow down.
+      - navigation "Explore an area of Dhaka":
+        - generic: Fly to
+        - button "Sangsad Bhaban সংসদ ভবন" [ref=f33e31] [cursor=pointer]:
+          - text: Sangsad Bhaban
+          - generic [ref=f33e32]: সংসদ ভবন
+        - button "Dhaka University ঢাকা বিশ্ববিদ্যালয়" [ref=f33e33] [cursor=pointer]:
+          - text: Dhaka University
+          - generic [ref=f33e34]: ঢাকা বিশ্ববিদ্যালয়
+        - button "Old Dhaka পুরান ঢাকা" [ref=f33e35] [cursor=pointer]:
+          - text: Old Dhaka
+          - generic [ref=f33e36]: পুরান ঢাকা
+        - button "Motijheel মতিঝিল" [ref=f33e37] [cursor=pointer]:
+          - text: Motijheel
+          - generic [ref=f33e38]: মতিঝিল
+        - button "Hatirjheel হাতিরঝিল" [ref=f33e39] [cursor=pointer]:
+          - text: Hatirjheel
+          - generic [ref=f33e40]: হাতিরঝিল
+        - button "Gulshan & Banani গুলশান ও বনানী" [ref=f33e41] [cursor=pointer]:
+          - text: Gulshan & Banani
+          - generic [ref=f33e42]: গুলশান ও বনানী
+        - button "Dhanmondi ধানমন্ডি" [ref=f33e43] [cursor=pointer]:
+          - text: Dhanmondi
+          - generic [ref=f33e44]: ধানমন্ডি
+        - button "Bashundhara · NSU বসুন্ধরা" [ref=f33e45] [cursor=pointer]:
+          - text: Bashundhara · NSU
+          - generic [ref=f33e46]: বসুন্ধরা
+        - button "Badda · BRAC বাড্ডা" [ref=f33e47] [cursor=pointer]:
+          - text: Badda · BRAC
+          - generic [ref=f33e48]: বাড্ডা
+        - button "Aftabnagar · EWU আফতাবনগর" [ref=f33e49] [cursor=pointer]:
+          - text: Aftabnagar · EWU
+          - generic [ref=f33e50]: আফতাবনগর
+        - button "Karwan Bazar কারওয়ান বাজার" [ref=f33e51] [cursor=pointer]:
+          - text: Karwan Bazar
+          - generic [ref=f33e52]: কারওয়ান বাজার
+        - button "Rampura & Banasree রামপুরা" [ref=f33e53] [cursor=pointer]:
+          - text: Rampura & Banasree
+          - generic [ref=f33e54]: রামপুরা
+        - button "Kuril & Jamuna কুড়িল" [ref=f33e55] [cursor=pointer]:
+          - text: Kuril & Jamuna
+          - generic [ref=f33e56]: কুড়িল
+        - button "Uttara & Airport উত্তরা" [ref=f33e57] [cursor=pointer]:
+          - text: Uttara & Airport
+          - generic [ref=f33e58]: উত্তরা
+        - button "Mirpur মিরপুর" [ref=f33e59] [cursor=pointer]:
+          - text: Mirpur
+          - generic [ref=f33e60]: মিরপুর
+        - button "Savar Memorial স্মৃতিসৌধ" [ref=f33e61] [cursor=pointer]:
+          - text: Savar Memorial
+          - generic [ref=f33e62]: স্মৃতিসৌধ
+        - generic: Scroll or press Esc to return
+    - region "One sentence. All of Dhaka, filtered.":
+      - generic [ref=f33e63]:
+        - heading "One sentence. All of Dhaka, filtered." [level=2] [ref=f33e64]
+        - paragraph [ref=f33e65]:
+          - text: “I want
+          - generic [ref=f33e66]: 3 bedrooms,
+          - generic [ref=f33e67]: a lift and generator backup,
+          - generic [ref=f33e69]:
+            - text: under
+            - generic [ref=f33e70]: ৳1.5 crore,
+          - generic [ref=f33e71]: 30 min to Motijheel by Metro,
+          - generic [ref=f33e72]: close to a good school.”
+        - generic [ref=f33e73]:
+          - generic [ref=f33e74]: 1,901
+          - generic [ref=f33e75]: buildings in this modelstill in the running
+        - list [aria-hidden] [ref=f33e76]:
+          - listitem [ref=f33e77]
+          - listitem [ref=f33e78]
+          - listitem [ref=f33e79]
+          - listitem [ref=f33e80]
+          - listitem [ref=f33e81]
+    - region "Three flats left. Each one tells you why.":
+      - generic:
+        - generic:
+          - heading "Three flats left. Each one tells you why." [level=2]:
+            - text: Three flats left.
+            - emphasis: Each one tells you why.
+          - paragraph: Every match arrives with a score, the reasons it made the cut, and what we haven't confirmed yet.
+        - generic:
+          - article [ref=f33e82]:
+            - img "Illustration of a cream apartment building with balconies on a leafy Dhanmondi road" [ref=f33e84]
+            - generic [ref=f33e85]:
+              - paragraph [ref=f33e86]: Match 1 of 3
+              - paragraph [ref=f33e87]: 0% match
+              - heading "Road 7A, Dhanmondi" [level=3] [ref=f33e88]
+              - paragraph [ref=f33e89]: 3 bed · 1,650 sq ft · 2 schools within 1 km · lake-side walks
+              - paragraph [ref=f33e90]: "? Not yet confirmed: whether a car park space is included."
+          - article [ref=f33e91]:
+            - img "Illustration of a pale green mid-rise block next to the elevated Metro line in Mirpur" [ref=f33e93]
+            - generic [ref=f33e94]:
+              - paragraph [ref=f33e95]: Match 2 of 3
+              - paragraph [ref=f33e96]: 0% match
+              - heading "Section 10, Mirpur" [level=3] [ref=f33e97]
+              - paragraph [ref=f33e98]: 3 min walk to Mirpur-10 station · 22 min to Motijheel
+              - paragraph [ref=f33e99]: "? Not yet confirmed: piped gas line, or cylinder only."
+          - article [ref=f33e100]:
+            - img "Illustration of a tall terracotta apartment tower by a lake in Uttara" [ref=f33e102]
+            - generic [ref=f33e103]:
+              - paragraph [ref=f33e104]: Match 3 of 3
+              - paragraph [ref=f33e105]: 0% match
+              - heading "Sector 7, Uttara" [level=3] [ref=f33e106]
+              - paragraph [ref=f33e107]: One Metro line straight to Motijheel · lake view from the 8th floor
+              - paragraph [ref=f33e108]: "? Not yet confirmed: the developer's hand-over date."
+    - region "Ranked by fit. Never by who paid.":
+      - generic [ref=f33e109]:
+        - heading [level=2] [ref=f33e110]:
+          - text: Ranked by fit.
+          - emphasis [ref=f33e111]: Never by who paid.
+        - paragraph [ref=f33e112]: On most portals the first result is whoever bought the top slot. Here the order comes only from how well a flat matches your brief. No one can pay to move up.
+        - list [ref=f33e113]:
+          - listitem [ref=f33e114]:
+            - generic [ref=f33e115]: 38%
+            - generic [ref=f33e116]:
+              - text: Lakeview Towers
+              - generic [ref=f33e117]: Hatirjheel
+            - generic [ref=f33e118]: Paid placement
+          - listitem [ref=f33e119]:
+            - generic [ref=f33e120]: 96%
+            - generic [ref=f33e121]:
+              - text: Road 7A
+              - generic [ref=f33e122]: Dhanmondi
+          - listitem [ref=f33e123]:
+            - generic [ref=f33e124]: 93%
+            - generic [ref=f33e125]:
+              - text: Section 10
+              - generic [ref=f33e126]: Mirpur
+          - listitem [ref=f33e127]:
+            - generic [ref=f33e128]: 91%
+            - generic [ref=f33e129]:
+              - text: Sector 7
+              - generic [ref=f33e130]: Uttara
+    - region "One building, 100 flats. 37 lights already on.":
+      - generic:
+        - heading "One building, 100 flats. 37 lights already on." [level=2]:
+          - text: One building, 100 flats.
+          - emphasis: 37 lights already on.
+        - paragraph: The first 100 members join free. You get in before the wider market, and you help decide what property search in Dhaka should feel like.
+        - paragraph:
+          - generic: 37 of 100 places claimed
+      - generic:
+        - list:
+          - listitem: First look at new listings. Matches reach you before they reach everyone else.
+          - listitem: Priority matching. Tell us once what you need. We take it from there.
+          - listitem: A say in the roadmap. Vote on features, try new tools early, talk to the team directly.
+          - listitem: Members-only market notes. Short, plain briefings on prices across Dhaka's areas.
+          - listitem: Referral rewards. Every founding member gets a personal invite code.
+        - generic [ref=f33e131]:
+          - tablist "Who are you?" [ref=f33e132]:
+            - tab "I'm looking for a home" [selected] [ref=f33e133] [cursor=pointer]
+            - tab "I'm an agent or developer" [ref=f33e134] [cursor=pointer]
+          - tabpanel "I'm looking for a home" [ref=f33e135]:
+            - generic [ref=f33e136]:
+              - generic [ref=f33e137]: Email address
+              - textbox "Email address" [ref=f33e138]:
+                - /placeholder: name@example.com
+            - generic [ref=f33e139]:
+              - generic [ref=f33e140]: What are you looking for? optional
+              - textbox "What are you looking for? optional" [ref=f33e141]:
+                - /placeholder: e.g. 3-bed in Dhanmondi or Lalmatia, under ৳1.8 crore, near a school
+            - button "Switch on the lights in flat 38" [ref=f33e142] [cursor=pointer]
+            - paragraph [ref=f33e143]: We only email when something genuinely fits. Leave any time.
+    - region "Dhaka, area by area":
+      - generic:
+        - generic:
+          - heading "Dhaka, area by area" [level=2]
+          - list:
+            - listitem:
+              - paragraph:
+                - text: Hatirjheel
+                - generic: হাতিরঝিল
+              - paragraph: The lake, its loop roads and lit bridges, between Tejgaon and Rampura.
+            - listitem:
+              - paragraph:
+                - text: Badda · BRAC University
+                - generic: বাড্ডা
+              - paragraph: "The vertical campus: a park underneath, classrooms floating above."
+            - listitem:
+              - paragraph:
+                - text: Aftabnagar · East West University
+                - generic: আফতাবনগর
+              - paragraph: Newer blocks east of Rampura, out toward the Balu river.
+            - listitem:
+              - paragraph:
+                - text: Bashundhara · North South University
+                - generic: বসুন্ধরা
+              - paragraph: Wide planned roads and Dhaka's busiest private campus.
+    - region "Questions, answered.":
+      - generic:
+        - heading "Questions, answered." [level=2]:
+          - text: Questions,
+          - emphasis: answered.
+        - paragraph:
+          - text: Something else on your mind?
+          - link "hello@bashascan.com.bd" [ref=f33e144] [cursor=pointer]:
+            - /url: mailto:hello@bashascan.com.bd
+      - generic:
+        - group [ref=f33e145]:
+          - generic "How is this different from a normal property portal? +" [ref=f33e146] [cursor=pointer]
+        - group [ref=f33e147]:
+          - generic "Which areas do you cover? +" [ref=f33e148] [cursor=pointer]
+        - group [ref=f33e149]:
+          - generic "Can I trust what the AI says about a flat? +" [ref=f33e150] [cursor=pointer]
+        - group [ref=f33e151]:
+          - generic "Do you cover rentals as well as buying? +" [ref=f33e152] [cursor=pointer]
+        - group [ref=f33e153]:
+          - generic "Will you call the agent or developer for me? +" [ref=f33e154] [cursor=pointer]
+    - region "Find your basha, in your own words.":
+      - heading "Find your basha, in your own words." [level=2]:
+        - text: Find your
+        - emphasis: basha
+        - text: ", in your own words."
+      - generic [ref=f33e155]:
+        - generic [ref=f33e156]: Describe the home you want
+        - textbox "Describe the home you want" [ref=f33e157]:
+          - /placeholder: Describe the home you want…
+        - link "Claim my place" [ref=f33e158] [cursor=pointer]:
+          - /url: "#founding"
+      - paragraph:
+        - generic: 37 of 100 places claimed
+  - contentinfo [ref=f33e159]:
+    - generic [ref=f33e160]:
+      - generic [ref=f33e161]:
+        - heading "Explore" [level=3] [ref=f33e162]
+        - link "How it finds" [ref=f33e163] [cursor=pointer]:
+          - /url: "#brief"
+        - link "Matches" [ref=f33e164] [cursor=pointer]:
+          - /url: "#matches"
+        - link "How it ranks" [ref=f33e165] [cursor=pointer]:
+          - /url: "#fit"
+      - generic [ref=f33e166]:
+        - heading "Join" [level=3] [ref=f33e167]
+        - link "Founding 100" [ref=f33e168] [cursor=pointer]:
+          - /url: "#founding"
+        - link "For agents & developers" [ref=f33e169] [cursor=pointer]:
+          - /url: "#founding"
+        - link "Questions" [ref=f33e170] [cursor=pointer]:
+          - /url: "#faq"
+      - generic [ref=f33e171]:
+        - heading "Say hello" [level=3] [ref=f33e172]
+        - link "hello@bashascan.com.bd" [ref=f33e173] [cursor=pointer]:
+          - /url: mailto:hello@bashascan.com.bd
+        - generic [ref=f33e174]: Gulshan-2, Dhaka 1212
+    - paragraph [aria-hidden] [ref=f33e175]: BashaScan
+    - generic [ref=f33e176]:
+      - generic [ref=f33e177]: © 2026 BashaScan Ltd.
+      - generic [ref=f33e178]:
+        - link "Privacy" [ref=f33e179] [cursor=pointer]:
+          - /url: "#"
+        - link "Terms" [ref=f33e180] [cursor=pointer]:
+          - /url: "#"
+        - link "Back to top" [ref=f33e181] [cursor=pointer]:
+          - /url: "#top"
+  - alert [ref=f33e182]
