@@ -1,9 +1,10 @@
 import CityStage from "@/components/CityStage";
 import ThemeSwitch from "@/components/ThemeSwitch";
+import CitySwitch from "@/components/CitySwitch";
 import JoinForm from "@/components/JoinForm";
 import FinalForm from "@/components/FinalForm";
 import { Claimed, Meter } from "@/components/Claimed";
-import { brand, brief, matches, promoted, perks, faq, exploreAreas, flyover } from "@/lib/content";
+import { brand, brief, matches, promoted, perks, faq, exploreAreas, chittagongAreas, flyover } from "@/lib/content";
 
 function Taka({ text }: { text: string }) {
   // Instrument Serif has no ৳ glyph: set it in the Bangla face
@@ -30,6 +31,7 @@ export default function Home() {
           <a href="#fit">How it ranks</a>
           <a href="#faq">Questions</a>
         </nav>
+        <CitySwitch />
         <ThemeSwitch />
         <a className="btn btn--amber btn--sm" href="#founding" aria-label="Join the first 100">Join<span className="hide-sm">&nbsp;the first 100</span></a>
       </header>
@@ -38,7 +40,7 @@ export default function Home() {
         {/* 1. Hero */}
         <section className="hero" id="hero" aria-labelledby="hero-title">
           <div className="hero__inner">
-            <p className="hero__place"><span className="dot" /><span><span className="when-dark">Dhaka, after maghrib.</span><span className="when-light">Dhaka, this morning.</span> Founding access is open.</span></p>
+            <p className="hero__place"><span className="dot" /><span><span className="in-dhaka"><span className="when-dark">Dhaka, after maghrib.</span><span className="when-light">Dhaka, this morning.</span> Founding access is open.</span><span className="in-ctg">Chattogram preview: BashaScan comes here next. Scroll to return to Dhaka.</span></span></p>
             <h1 className="hero__title" id="hero-title">
               <span className="line"><span>Describe it once.</span></span>
               <span className="line"><span>We&apos;ll keep <em>looking.</em></span></span>
@@ -52,11 +54,11 @@ export default function Home() {
           <p className="hero__hint"><span className="hint__mouse" />Tap any building to scan it. Drag the map to look around (two fingers on a phone). Scroll, and watch Dhaka narrow down.</p>
           <nav className="explore" aria-label="Explore an area of Dhaka" hidden>
             <span className="explore__k">Fly to</span>
-            {exploreAreas.map((a) => (
-              <button className="chip" type="button" data-area={a.id} aria-pressed="false" key={a.id}>
+            {[["dhaka", exploreAreas], ["chittagong", chittagongAreas]].flatMap(([cityId, list]) => (list as typeof exploreAreas).map((a) => (
+              <button className="chip" type="button" data-area={a.id} data-city={cityId as string} aria-pressed="false" key={`${cityId}-${a.id}`}>
                 {a.name}<small lang="bn">{a.bn}</small>
               </button>
-            ))}
+            )))}
             <span className="explore__hint">Scroll or press Esc to return</span>
           </nav>
         </section>

@@ -110,3 +110,12 @@ export const flyover = [
   { id: "ewu", name: "Aftabnagar · East West University", bn: "আফতাবনগর", line: "Newer blocks east of Rampura, out toward the Balu river." },
   { id: "nsu", name: "Bashundhara · North South University", bn: "বসুন্ধরা", line: "Wide planned roads and Dhaka's busiest private campus." },
 ];
+
+// Chattogram's "Fly to" chips (map units: GEC Circle at 0,0, ~40 units per km, +z south)
+export const chittagongAreas = [
+  { id: "gec", name: "GEC & O.R. Nizam Rd", bn: "জিইসি", x: 15, z: 0, r: 160, el: 28, az: 10 },
+  { id: "agrabad", name: "Agrabad", bn: "আগ্রাবাদ", x: -40, z: 150, r: 170, el: 28, az: 15 },
+  { id: "kotwali", name: "Kotwali & Andarkilla", bn: "কোতোয়ালী", x: 60, z: 108, r: 150, el: 28, az: -10 },
+  { id: "port", name: "Port & Karnaphuli", bn: "বন্দর", x: -10, z: 255, r: 170, el: 26, az: 40 },
+  { id: "patenga", name: "Patenga Beach & Airport", bn: "পতেঙ্গা", x: -70, z: 500, r: 220, el: 26, az: 30 },
+];
