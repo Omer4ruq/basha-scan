@@ -49,7 +49,7 @@ export default function Home() {
               <Meter />
             </div>
           </div>
-          <p className="hero__hint"><span className="hint__mouse" />Tap any building to scan it. Scroll, and watch Dhaka narrow down.</p>
+          <p className="hero__hint"><span className="hint__mouse" />Tap any building to scan it. Drag the map to look around (two fingers on a phone). Scroll, and watch Dhaka narrow down.</p>
           <nav className="explore" aria-label="Explore an area of Dhaka" hidden>
             <span className="explore__k">Fly to</span>
             {exploreAreas.map((a) => (

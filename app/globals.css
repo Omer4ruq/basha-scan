@@ -63,7 +63,7 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; }
 /* ---------- stage ---------- */
 /* 100lvh: the stage keeps its size while a phone's address bar slides, so the 3D never re-lays out mid-scroll */
 .stage { position: fixed; top: 0; left: 0; right: 0; height: 100vh; height: 100lvh; z-index: 0; pointer-events: none; }
-.stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; pointer-events: auto; opacity: 0; transition: opacity 1.2s ease; }
+.stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; pointer-events: auto; touch-action: pan-y; /* one finger scrolls the page, two move the map */ opacity: 0; transition: opacity 1.2s ease; }
 .stage.is-ready canvas { opacity: 1; }
 .stage__poster {
   position: absolute; inset: 0;
@@ -186,6 +186,8 @@ main a, main button, main input, main textarea, main summary, main form, main .c
 .explore { position: relative; display: flex; align-items: center; gap: 8px; margin: 18px calc(var(--gut) * -1) 0; padding: 4px var(--gut) 6px; overflow-x: auto; scrollbar-width: none; }
 .explore[hidden] { display: none; }
 .explore::-webkit-scrollbar { display: none; }
+@media (hover: hover) { .explore { cursor: grab; } .explore.is-dragging { cursor: grabbing; user-select: none; } .explore.is-dragging .chip { pointer-events: none; } }
+.explore { -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 56px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 56px), transparent); } /* the fade says there's more */
 .explore__k { flex: none; font: 600 11px/1 var(--sans); text-transform: uppercase; letter-spacing: .16em; color: var(--amber); margin-right: 4px; }
 .explore__hint { flex: none; font-size: 12px; color: var(--ink-3); opacity: 0; transition: opacity .4s; padding-left: 6px; }
 .chip { flex: none; display: inline-flex; align-items: baseline; gap: 7px; min-height: 44px; padding: 0 15px; border-radius: 99px; border: 1px solid var(--line); background: var(--panel); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); color: var(--ink); font: 500 13.5px/44px var(--sans); cursor: pointer; transition: background .25s, border-color .25s, color .25s; }
