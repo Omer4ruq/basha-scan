@@ -113,16 +113,17 @@ export const flyover = [
 
 // Chattogram's "Fly to" chips (map units: GEC Circle at 0,0, ~40 units per km, +z south)
 export const chittagongAreas = [
-  { id: "premier", name: "Premier University", bn: "প্রিমিয়ার", x: 32, z: 10, r: 95, el: 30, az: 200 }, // from O.R. Nizam Road, looking at the GEC gate
-  { id: "premiereng", name: "Premier Engineering, Prabartak", bn: "প্রবর্তক", x: 54, z: -24, r: 72, el: 20, az: 165 }, // facing its front from O.R. Nizam Road
-  { id: "premierlaw", name: "Premier Law, Hazari Lane", bn: "প্রিমিয়ার আইন", x: 90, z: 98, r: 64, el: 34, az: -40 }, // facing its glass front from the lane, over Pori Hill
-  { id: "gec", name: "GEC & O.R. Nizam Rd", bn: "জিইসি", x: 15, z: 0, r: 160, el: 28, az: 10 },
-  { id: "agrabad", name: "Agrabad", bn: "আগ্রাবাদ", x: -40, z: 150, r: 170, el: 28, az: 15 },
-  { id: "kotwali", name: "Kotwali & Andarkilla", bn: "কোতোয়ালী", x: 60, z: 108, r: 150, el: 28, az: -10 },
+  { id: "gec", name: "GEC & Gol Pahar", bn: "জিইসি", x: 10, z: 10, r: 150, el: 30, az: 10 },
+  { id: "jamalkhan", name: "Jamal Khan & Chawkbazar", bn: "জামালখান", x: 66, z: 72, r: 150, el: 32, az: 15 },
+  { id: "kazirdewri", name: "Kazir Dewri & Lalkhan Bazar", bn: "কাজীর দেউড়ি", x: 15, z: 62, r: 120, el: 30, az: 20 },
+  { id: "kotwali", name: "Kotwali & Pori Hill", bn: "কোতোয়ালী", x: 70, z: 105, r: 130, el: 30, az: -10 },
+  { id: "station", name: "Station & Batali Hill", bn: "স্টেশন", x: 20, z: 105, r: 150, el: 28, az: 25 },
+  { id: "bahaddarhat", name: "Bahaddarhat & Chandgaon", bn: "বহদ্দারহাট", x: 118, z: -40, r: 160, el: 30, az: 10 },
+  { id: "agrabad", name: "Agrabad", bn: "আগ্রাবাদ", x: -39, z: 153, r: 170, el: 28, az: 15 },
   { id: "port", name: "Port & Karnaphuli", bn: "বন্দর", x: -10, z: 255, r: 170, el: 26, az: 40 },
   { id: "patenga", name: "Patenga Beach & Airport", bn: "পতেঙ্গা", x: -70, z: 500, r: 220, el: 26, az: 30 },
-  { id: "station", name: "Station & Batali Hill", bn: "স্টেশন", x: 10, z: 95, r: 140, el: 26, az: 25 },
   { id: "shahamanat", name: "Shah Amanat Bridge", bn: "শাহ আমানত সেতু", x: 140, z: 95, r: 150, el: 24, az: -30 },
+  { id: "sagorika", name: "Sagorika", bn: "সাগরিকা", x: -190, z: -80, r: 150, el: 28, az: 30 },
   { id: "foys", name: "Foy's Lake & Khulshi", bn: "ফয়েস লেক", x: -85, z: -40, r: 150, el: 28, az: 30 },
   { id: "cu", name: "University of Chittagong", bn: "চবি", x: -135, z: -470, r: 190, el: 30, az: 15 },
 ];

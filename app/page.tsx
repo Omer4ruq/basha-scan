@@ -40,7 +40,7 @@ export default function Home() {
         {/* 1. Hero */}
         <section className="hero" id="hero" aria-labelledby="hero-title">
           <div className="hero__inner">
-            <p className="hero__place"><span className="dot" /><span><span className="in-dhaka"><span className="when-dark">Dhaka, after maghrib.</span><span className="when-light">Dhaka, this morning.</span> Founding access is open.</span><span className="in-ctg">Chattogram preview: BashaScan comes here next. Scroll to return to Dhaka.</span></span></p>
+            <p className="hero__place"><span className="dot" /><span><span className="in-dhaka"><span className="when-dark">Dhaka, after maghrib.</span><span className="when-light">Dhaka, this morning.</span> Founding access is open.</span><span className="in-ctg">Chattogram preview: BashaScan comes here next.</span></span></p>
             <h1 className="hero__title" id="hero-title">
               <span className="line"><span>Describe it once.</span></span>
               <span className="line"><span>We&apos;ll keep <em>looking.</em></span></span>
