@@ -1,14 +1,29 @@
 "use client";
 
+import { useEffect, useRef } from "react";
+
+const CYCLE_SECS = 120; // while you stay on the page, the city passes from day to night (and back) this often
+
+function setTheme(t: string, save: boolean) {
+  const root = document.documentElement;
+  root.dataset.theme = t;
+  document.getElementById("themeBtn")?.setAttribute("aria-checked", String(t === "light"));
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.setAttribute("content", t === "light" ? "#f4efe4" : "#0d1216");
+  if (save) try { localStorage.setItem("bs-theme", t); } catch {}
+}
+const flip = (save: boolean) => setTheme(document.documentElement.dataset.theme === "light" ? "dark" : "light", save);
+
 export default function ThemeSwitch() {
-  const toggle = () => {
-    const root = document.documentElement;
-    const t = root.dataset.theme === "light" ? "dark" : "light";
-    root.dataset.theme = t;
-    const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute("content", t === "light" ? "#f4efe4" : "#0d1216");
-    try { localStorage.setItem("bs-theme", t); } catch {}
-  };
+  const secs = useRef(0);
+  useEffect(() => {
+    setTheme(document.documentElement.dataset.theme || "dark", false); // sync aria-checked with the saved theme
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    // counts only while the tab is visible; the automatic change isn't remembered
+    const id = setInterval(() => { if (!document.hidden && ++secs.current >= CYCLE_SECS) { secs.current = 0; flip(false); } }, 1000);
+    return () => clearInterval(id);
+  }, []);
+  const toggle = () => { secs.current = 0; flip(true); };
   return (
     <button className="switch" id="themeBtn" type="button" role="switch" aria-checked="false" aria-label="Daytime Dhaka" onClick={toggle} suppressHydrationWarning>
       <span className="switch__track" aria-hidden="true">
